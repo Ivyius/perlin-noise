@@ -1,10 +1,9 @@
 # 2D Perlin Noise
 
-This is my simlpe implementation of Ken Perlin's noise algorithm implemented in
-Rust.
-
 <p align="center">
-    ![](./perlin_noise.png)
+    This is my simlpe implementation of Ken Perlin's noise algorithm implemented in
+    Rust.
+    <img src="./perlin_noise.png">
 </p>
 
 Resources:
