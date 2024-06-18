@@ -3,7 +3,9 @@
 This is my simlpe implementation of Ken Perlin's noise algorithm implemented in
 Rust.
 
-![](./perlin_noise.png)
+<p align="center">
+    ![](./perlin_noise.png)
+</p>
 
 Resources:
 
