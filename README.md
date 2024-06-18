@@ -1,0 +1,11 @@
+# 2D Perlin Noise
+
+This is my simlpe implementation of Ken Perlin's noise algorithm implemented in
+Rust.
+
+![](./perlin_noise.png)
+
+Resources:
+
+- https://www.cs.umd.edu/class/spring2018/cmsc425/Lects/lect13-2d-perlin.pdf
+- https://en.wikipedia.org/wiki/Perlin_noise
