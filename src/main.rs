@@ -109,7 +109,7 @@ fn create_image(perlin: Vec<Vec<f32>>, filename: &str) {
             // Normalize the values from [-1, 1] to [0, 255] so each so we can
             // do RGB(255, 255, 255) as it is an 8 bit integer.
             let p_value = ((value + 1.0) * 127.5).clamp(0.0, 255.0) as u8;
-            img.put_pixel(j as u32, i as u32, Rgb([40, 19, p_value]));
+            img.put_pixel(j as u32, i as u32, Rgb([62, 42, p_value]));
         }
     }
 
@@ -121,13 +121,13 @@ fn create_image(perlin: Vec<Vec<f32>>, filename: &str) {
 }
 
 fn main() {
-    let lin         = linspace(0.0, 2.0, 400);
+    let lin         = linspace(0.0, 2.0, 275);
     let (x, y)      = meshgrid(&lin, &lin);
 
     let seed: u64   = 1293786;
     let mut rng     = SmallRng::seed_from_u64(seed);
 
-    let octaves     = 7;
+    let octaves     = 8;
     let persistence = 0.67;
     let per = perlin(x, y, &mut rng, octaves, persistence);
 
