@@ -1,6 +1,6 @@
 # 2D Perlin Noise
 
-This is my simlpe implementation of Ken Perlin's noise algorithm implemented in
+This is my simple implementation of Ken Perlin's noise algorithm implemented in
 Rust.
 
 <p align="center">
